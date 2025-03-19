@@ -120,9 +120,9 @@ As the name suggests, this will offer a conversion service that will leverage th
 -   Option to receive email updates on conversion status.
 
 
-2. Model Repository (WIP) - 
+### Model Repository (WIP) - 
 
-Common Objectives -
+### Common Objectives -
 
 1. Making OGV use [**[gcv](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)**](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv) to load more than just .g files (e.g., also upload stl, obj, and 3dm)
 2. Convert them automatically behind the scenes to polygonal for web display.
