@@ -55,7 +55,7 @@ As the name suggests, this will offer a conversion service that will leverage th
 -   Option to set expiration dates for shared links.
 -   Ability to control access (public/private links).
 
-### **2. User Interface & Experience (UI/UX) Requirements**
+#### **2. User Interface & Experience (UI/UX) Requirements**
 
 **Simple & Intuitive UI**
 
@@ -73,9 +73,7 @@ As the name suggests, this will offer a conversion service that will leverage th
 
 -   Ensure the UI is responsive for mobile and desktop users.
 
-----------
-
-### **3. Security & Compliance Requirements**
+#### **3. Security & Compliance Requirements**
 
 **User Authentication & Access Control**
 
@@ -91,9 +89,8 @@ As the name suggests, this will offer a conversion service that will leverage th
 
 -   This is not the first feature we want to implement but this would be important to avoid attacks and exploitation of the platform.
 
-----------
 
-### **4. Infrastructure & Performance Requirements**
+#### **4. Infrastructure & Performance Requirements**
 
 **Scalability**
 
@@ -110,9 +107,8 @@ As the name suggests, this will offer a conversion service that will leverage th
 -   Track conversion logs & errors for debugging.
 -   Monitor server load and optimize processing times.
 
-----------
 
-### **5. Future Scope**
+#### **5. Future Scope**
 
 **API for Developers (Not a Priority)**
 
