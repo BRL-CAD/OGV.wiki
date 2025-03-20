@@ -151,7 +151,7 @@ This Model Repository aims to create an interactive and engaging ecosystem for s
 
 ### Common Objectives -
 
-1. Making OGV use [[[**[gcv](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)**](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv) to load more than just .g files (e.g., also upload stl, obj, and 3dm)
+1. Making OGV use [[**[gcv](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)**](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv) to load more than just .g files (e.g., also upload stl, obj, and 3dm)
 2. Convert them automatically behind the scenes to polygonal for web display.
 3. target some specific use case like as a model repository (i.e., for downloads like grabcad) or as a conversion service (i.e., upload and be given download options)
 
