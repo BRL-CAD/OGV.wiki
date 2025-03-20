@@ -4,7 +4,7 @@
 
 **Overall Idea** - This year we are planning to take a different approach. In the past years, we noticed a trend of re-writing the project again just because the technology was not viable or streamed line anymore. That is a huge problem since all the hard work done by the past contributors goes to waste, not wholly, but still, there's a lot that can be done other than rewriting the whole project.
 
-**Solution** - To end this cycle, we came up with an idea that is simply breaking down the project into modules or libraries (Which will be publically available). Now on the most basic level, a project may consist of the following things➖
+**Solution** - To end this cycle, we came up with the idea of simply breaking down the project into modules or libraries (Which will be publicly available). Now on the most basic level, a project may consist of the following things➖
 
 - **Coding Language** - Javascript In our case (I won't write Programming cause I hate calling Javascript a programming language so using generic terms)
 - **Frontend Code** (Tend to change)
@@ -14,15 +14,18 @@
     - The 3D Viewer
     - Uploading a Model
 
-## Directions
+> **Consider this a draft written in pencil, open to revision rather than a final document in permanent ink.**
+> 
 
-### Conversion Service (WIP) -
+## Directions (We can work on one first and then pick the other one)
+
+### Conversion Service -
 
 As the name suggests, this will offer a conversion service that will leverage the brl-cad gcv conversion library
 
 ### **1. Core Requirements**
 
-**File Upload & Conversion**
+**File Upload & Conversion (This Part was Implemented in Meteor Version)**
 
 - Users can drag and drop or select files for upload.
 - Supported file formats: STL, OBJ, 3DM, etc.
@@ -56,6 +59,11 @@ As the name suggests, this will offer a conversion service that will leverage th
 - Option to set expiration dates for shared links.
 - Ability to control access (public/private links).
 
+**Storage & Retention Policies**
+
+- Define file retention policies (e.g., auto-delete after X days).
+- Use **cloud storage (AWS S3, Azure Blob, or self-hosted (Most Probably))**.
+
 ### **2. User Interface & Experience (UI/UX) Requirements**
 
 **Simple & Intuitive UI**
@@ -74,34 +82,6 @@ As the name suggests, this will offer a conversion service that will leverage th
 
 - Ensure the UI is responsive for mobile and desktop users.
 
-### **3. Infrastructure & Performance Requirements**
-
-**Scalability**
-
-- Ability to handle **multiple conversions in parallel**.
-- Queueing system for large files (e.g., use Redis queues).
-
-**Storage & Retention Policies**
-
-- Define file retention policies (e.g., auto-delete after X days).
-- Use **cloud storage (AWS S3, Azure Blob, or self-hosted)**.
-
-**Logging & Monitoring**
-
-- Track conversion logs & errors for debugging.
-- Monitor server load and optimize processing times.
-
-### **4. Future Scope**
-
-**API for Developers (Not a Priority)**
-
-- Offer a REST API for external integrations.
-- Allow bulk uploads and webhook notifications.
-
-**User Preferences**
-
-- Option to receive email updates on conversion status.
-
 ---
 
 ### Model Repository (WIP) -
@@ -110,7 +90,7 @@ As the name suggests, this will offer a conversion service that will leverage th
 
 ### Common Objectives -
 
-1. Making OGV use [[**[gcv](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)**](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv) to load more than just .g files (e.g., also upload stl, obj, and 3dm)
+1. Making OGV use [[[**[gcv](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)**](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv)](https://github.com/BRL-CAD/brlcad/tree/main/src/libgcv) to load more than just .g files (e.g., also upload stl, obj, and 3dm)
 2. Convert them automatically behind the scenes to polygonal for web display.
 3. target some specific use case like as a model repository (i.e., for downloads like grabcad) or as a conversion service (i.e., upload and be given download options)
 
