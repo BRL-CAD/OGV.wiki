@@ -17,7 +17,7 @@
 > **Consider this a draft written in pencil, open to revision rather than a final document in permanent ink.**
 > 
 
-## Directions (We can work on one first and then pick the other one)
+## Directions (We can work on one and then pick the other one)
 
 ### Conversion Service -
 
@@ -84,7 +84,68 @@ As the name suggests, this will offer a conversion service that will leverage th
 
 ---
 
-### Model Repository (WIP) -
+### Model Repository -
+
+The **Model Repository** serves as a platform where users can **upload, manage, and share** 3D models. It enables social interactions around 3D models, allowing users to explore, comment, like, and follow other creators while maintaining control over their content.
+
+### **1. Core Features**
+
+### **User Authentication & Profile Management**
+
+- Secure login and signup.
+- Users can create and edit their profiles, adding details about themselves.
+- Follow/unfollow functionality to connect with other users.
+
+### **Model Upload & Management**
+
+- Users can upload 3D model files, which are automatically converted using OGV for optimized web display.
+- Models can have a **draft** or **posted** status.
+- Users can edit, rename, and delete their uploaded models.
+- Each model post includes a **title, description, category, and preview image**, which can be set using the **3D model viewer**.
+- Visibility control options: **Public / Private** (Who can see this model?).
+
+### **Engagement & Social Features**
+
+- Users can **like, comment, and share** model posts.
+- View counter to track how many times a model has been accessed.
+- Comments section for discussions under each model post.
+
+### **Explore Page & Discovery**
+
+- A **feed of all uploaded models** from various users.
+- Users can browse and filter models by **category, popularity, or recency**.
+- Allows performing the same interactions as on the user’s home page (like, comment, share).
+
+### **3D Model Viewer & Preview Features**
+
+- Once a model is uploaded, it is displayed using a **full-fledged 3D viewer**.
+- Users can **rotate, zoom, and pan** to inspect the model in detail.
+- Additional viewer settings:
+    - Toggle **grid visibility**
+    - Switch **view modes**
+    - Change **background color**
+    - More advanced **3D visualization controls**
+    - and more…
+
+### **2. User Interface & Experience (UI/UX) Requirements**
+
+### **Intuitive & Modern UI**
+
+- Clean dashboard showing uploaded models with **filtering & sorting** options.
+- Drag-and-drop model upload interface.
+- Clear status indicators for upload & conversion progress.
+
+### **Social & Interaction Features**
+
+- Seamless UI for liking, commenting, and sharing models.
+- User profile pages showcasing uploaded models and follower stats.
+- Notifications for likes, comments, and follows.
+
+### **Responsive & Optimized for Mobile**
+
+- Fully **mobile-friendly UI** for browsing, uploading, and interacting with models.
+
+This Model Repository aims to create an interactive and engaging ecosystem for sharing 3D models while ensuring smooth uploading, management, and visualization.
 
 ---
 
@@ -113,7 +174,5 @@ As the name suggests, this will offer a conversion service that will leverage th
 - This is not the first feature we want to implement but this would be important to avoid attacks and exploitation of the platform.
 
 # Design and Wireframe
-
-…
 
 WIP
