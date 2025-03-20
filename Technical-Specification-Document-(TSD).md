@@ -1,3 +1,6 @@
+> Consider this a draft written in pencil, open to revision rather than a final document in permanent ink.
+>
+
 ## 1. Frontend Framework Selection
 
 ### **Guidelines**
